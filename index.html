@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>my CV</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>Миши</h1>
+    <button id="theme-btn">Тъмен режим</button>
+    <p id="brief">Бъдещ уеб девелъпър</p>
+    <nav>
+      <a href="#forme">За мен</a>
+      <a href="#skills">Умения</a>
+      <a href="#education">Образование</a>
+      <a href="#projects">Проекти</a>
+      <a href="#contact">Контакт</a>
+    </nav>
+  </header>
+  <main>
+    <section id="for-me">
+      <h2>За мен</h2>
+      <p>Амбициран съм да науча каквото ми трябва за стажа.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Умения</h2>
+      <ul>
+        <li>Работа с JavaScript</li>
+        <li>Работа в екип</li>
+        <li>Справя се под напрежение</li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Образование</h2>
+      <p>Студент второкурсник в Технически Университет София.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Проекти</h2>
+      <div class="project-card">
+        <h4>Todo-app</h4>
+        <p>Приложение за управление на задачи с динамичен DOM и запазване в LocalStorage.</p>
+        <a href="https://mishutu.github.io/todo-app/" target="_blank" rel="noopener noreferrer">Виж на живо</a>
+        <a href="https://github.com/mishutu/todo-app" target="_blank" rel="noopener noreferrer">Код в GitHub</a>
+      </div>
+      <div class="project-card">
+        <h4>Weather-app</h4>
+        <p>Приложение за прогноза за времето в София, използващо Open-Meteo API и async/await.</p>
+        <a href="https://mishutu.github.io/weather-app/" target="_blank" rel="noopener noreferrer">Виж на живо</a>
+        <a href="https://github.com/mishutu/weather-app" target="_blank" rel="noopener noreferrer">Код в GitHub</a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Контакт</h2>
+      <form>
+        <label for="name">Име:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Имейл:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Съобщение</label>
+        <textarea id="message" name="message"></textarea>
+
+        <button type="submit">Изпрати</button>
+        <p id="form-feedback"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <a href="https://github.com/mishutu" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+  </footer>
+</body>
+
+</html>
